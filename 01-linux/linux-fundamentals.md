@@ -1,4 +1,4 @@
-# Linux Fundamentals — Lab 01
+# Linux Fundamentals - Lab 01
 
 ## Environment
 
